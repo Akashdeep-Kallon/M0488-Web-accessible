@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="../assets/styles/event.css" />
+    <link rel="stylesheet" href="../assets/styles/main.css" />
+    <title>Monogatarya - Crear Evento</title>
+</head>
+
+<body>
+    <!-- sección principal -->
+    <!-- header -->
+    <header>
+        <div class="header-gruop">
+            <a href="../index.html" class="logo-link" aria-label="Volver a inicio">
+                <img src="../assets/img/logo.webp" alt="Logo de la página">
+            </a>
+            <h1>MONOGATARYA</h1>
+            <div class="right-group">
+                <a href="../profiles/profile-view.html#perfil-titulo" class="icon-btn white profile-edit-link"
+                    aria-label="Editar perfil">
+                    <span aria-hidden="true">✎</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+
+    <!-- contenido -->
+    <main class="page-main">
+        <div class="layout-container" style="min-width: 0;">
+            <section class="card-panel" aria-labelledby="crear-evento-title">
+                <h2 id="crear-evento-title" class="section-title">Formulario de gestión de evento</h2>
+                <form class="form-vertical" action="event-detail.html" method="POST">
+
+                    <div class="field-group">
+                        <label for="nombre-evento">Título del evento</label>
+                        <input id="nombre-evento" type="text" name="nombre" required minlength="3" maxlength="50">
+                    </div>
+                    <div class="field-group">
+                        <label for="fecha-evento">Fecha</label>
+                        <input id="fecha-evento" placeholder="dd/mm/yyyy" type="date" name="fecha" required>
+                    </div>
+                    <div class="field-group">
+                        <label for="lugar-evento">Lugar</label>
+                        <input id="lugar-evento" placeholder="ciudad y recinto" type="text" name="lugar" required
+                            minlength="3">
+                    </div>
+                    <div class="field-group">
+                        <label for="aforo">Aforo</label>
+                        <input id="aforo" placeholder="número estimado" type="number" name="aforo" min="50" required>
+                    </div>
+                    <div class="field-group">
+                        <label for="descripcion-evento">Descripción</label>
+                        <textarea id="descripcion-evento" name="descripcion" required minlength="10"
+                            maxlength="300"></textarea>
+                    </div>
+                    <div class="field-group">
+                        <label for="imagen">Imagen del evento</label>
+                        <input id="imagen" type="file" name="imagen" accept="image/*" required>
+                    </div>
+                    <div class="inline-actions">
+                        <button type="submit" class="btn btn-add">Publicar evento</button>
+                        <button type="reset" class="btn btn-delete">Cancelar</button>
+                    </div>
+                </form>
+            </section>
+        </div>
+    </main>
+
+    <input type="checkbox" id="menu-toggle" aria-label="Abrir o cerrar menú de navegación">
+
+    <nav aria-label="Menú de navegación">
+        <ul class="menu-width">
+            <li><a href="../index.html">Página de inicio</a></li>
+            <li><a href="event-create.html">Crear evento</a></li>
+            <!-- TODO: revisar ruta de este enlace -->
+            <li><a href="../catalogs/manga/manga-catalog.html">Catálogo de mangas</a></li>
+            <li><a href="event-detail.html">Eventos</a></li>
+            <!-- TODO: revisar ruta de este enlace -->
+            <li class="logout"><a href="../home.html">Cerrar sesión</a></li>
+        </ul>
+    </nav>
+
+    <!-- footer simple -->
+    <footer>
+        <div class="container">© 2026 Monogatarya. Todos los derechos reservados.</div>
+    </footer>
+
+</body>
+
+</html>

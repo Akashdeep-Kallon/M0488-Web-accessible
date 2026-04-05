@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="../assets/styles/event.css" />
+    <link rel="stylesheet" href="../assets/styles/main.css" />
+    <title>Monogatarya - Manga Barcelona 2025</title>
+</head>
+
+<body>
+    <!-- sección principal -->
+    <a class="sr-only skip-link" href="#event-main">Saltar al contenido principal</a>
+    <!-- header -->
+    <header>
+        <div class="header-gruop">
+            <a href="../index.html" class="logo-link" aria-label="Volver a inicio">
+                <img src="../assets/img/logo.webp" alt="Logo de la página">
+            </a>
+            <h1>MONOGATARYA</h1>
+            <div class="right-group">
+                <a href="../profiles/profile-view.html#perfil-titulo" class="icon-btn white profile-edit-link"
+                    aria-label="Editar perfil">
+                    <span aria-hidden="true">✎</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- contenido -->
+    <main class="page-main" id="event-main">
+        <div class="layout-container" style="min-width: 0;">
+            <article class="card-panel event-editorial" aria-labelledby="evento-titulo-2">
+                <section>
+                    <h2 id="evento-titulo-2" class="section-title">Manga Barcelona 2025</h2>
+                    <figure class="event-hero-image">
+                        <img src="../assets/gallery/card-manga-barcelona.webp"
+                            alt="Escenario principal de Manga Barcelona 2025">
+                    </figure>
+                    <h3>Descripción</h3>
+                    <p>Resumen de Manga Barcelona 2025 con novedades editoriales, zona de artistas, concursos y
+                        experiencias para fans del manga y el anime.</p>
+
+                    <h3>Vídeo del evento</h3>
+                    <p id="video-manga-desc" class="field-help">El vídeo resume actividades, zonas principales y recomendaciones de acceso.</p>
+                    <video controls preload="metadata" width="100%" aria-describedby="video-manga-desc" aria-label="Vídeo oficial de Manga Barcelona 2025">
+                        <source src="../assets/videos/video_MANGA-BARCELONA.mp4" type="video/mp4">
+                        Tu navegador no soporta vídeo HTML5.
+                    </video>
+                    <details>
+                        <summary>Transcripción completa del video</summary>
+                        <p>Presentación de áreas destacadas, actividades del día y recomendaciones de acceso para
+                            asistentes.</p>
+                    </details>
+
+                    <h3>Audio de recordatorios</h3>
+                    <p id="audio-manga-desc" class="field-help">Este audio ofrece recordatorios de horarios, firmas y puntos de información.</p>
+                    <audio controls preload="none" aria-describedby="audio-manga-desc" aria-label="Audio informativo de Manga Barcelona 2025">
+                        <source src="../assets/audios/audio_MANGA-BARCELONA.mp3" type="audio/mpeg">
+                        Tu navegador no soporta audio HTML5.
+                    </audio>
+                    <details>
+                        <summary>Transcripción del audio</summary>
+                        <p>Estás en Manga Barcelona 2025. Recuerda revisar horarios de firmas, concursos y charlas.
+                            Habrá puntos de información para resolver dudas en todo momento.</p>
+                    </details>
+                </section>
+
+                <aside class="event-aside" aria-labelledby="datos-evento-2">
+                    <h3 id="datos-evento-2">Datos del evento</h3>
+                    <dl>
+                        <dt>Fecha</dt>
+                        <dd>07/12/2025</dd>
+                        <dt>Ubicación</dt>
+                        <dd>Fira Barcelona Gran Via</dd>
+                        <dt>Aforo</dt>
+                        <dd>95.000 asistentes</dd>
+                        <dt>Horario</dt>
+                        <dd>09:00 - 20:00</dd>
+                    </dl>
+                    <div class="stack-actions">
+                        <button type="button" class="btn btn-add">Reservar plaza</button>
+
+                        <button type="button" class="btn btn-delete">Anular reserva</button>
+
+                        <a href="event-edit.html" class="btn btn-add">Editar evento (promotor)</a>
+                    </div>
+                </aside>
+            </article>
+        </div>
+    </main>
+
+    <input type="checkbox" id="menu-toggle" aria-label="Abrir o cerrar menú de navegación">
+
+    <nav aria-label="Menú de navegación">
+        <ul class="menu-width">
+            <li><a href="../index.html">Página de inicio</a></li>
+            <li><a href="event-create.html">Crear evento</a></li>
+            <!-- TODO: revisar ruta de este enlace -->
+            <li><a href="../catalogs/manga/manga-catalog.html">Catálogo de mangas</a></li>
+            <li><a href="event-detail.html">Eventos</a></li>
+            <!-- TODO: revisar ruta de este enlace -->
+            <li class="logout"><a href="../home.html">Cerrar sesión</a></li>
+        </ul>
+    </nav>
+
+    <!-- footer simple -->
+    <footer>
+        <div class="container">© 2026 Monogatarya. Todos los derechos reservados.</div>
+    </footer>
+</body>
+
+</html>

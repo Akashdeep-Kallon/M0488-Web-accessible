@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../assets/styles/auth.css">
+    <title>Monogatarya - Selecció de registre</title>
+</head>
+
+<body>
+    <!-- sección principal -->
+    <a class="sr-only skip-link" href="#register-title">Saltar al contenido principal</a>
+    <!-- contenido -->
+    <main class="container" aria-labelledby="register-title">
+        <a class="btn-back" href="../index.html" aria-label="Volver a la página principal">❮</a>
+
+        <h1 id="register-title">Registrarse</h1>
+        <p>Selecciona el tipo de cuenta que quieres crear.</p>
+
+        <nav aria-label="Tipos de registro">
+            <form action="register-lector.html" method="GET">
+                <button class="btn btn-primary" type="submit">Registro de lector</button>
+            </form>
+            <form action="register-promotor.html" method="GET">
+                <button class="btn btn-primary" type="submit">Registro de promotor</button>
+            </form>
+        </nav>
+    </main>
+</body>
+
+</html>

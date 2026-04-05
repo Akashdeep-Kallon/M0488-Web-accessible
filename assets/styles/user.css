@@ -1,0 +1,107 @@
+/* estilos del perfil */
+/* ===== Layout general ===== */
+.profile-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+}
+
+/* ===== Caja avatar ===== */
+.avatar-box {
+    display: grid;
+    place-items: center;
+    background: #2a2a2a;
+    -webkit-border-radius: 12px;
+    border-radius: 12px;
+    padding: 1.5rem;
+    text-align: center;
+}
+
+.avatar-box img {
+    width: min(220px, 60%);
+    border-radius: 50%;
+    border: 2px solid #666;
+    margin-bottom: 1rem;
+}
+
+/* input file */
+.file-label {
+    font-weight: 600;
+    margin-bottom: .4rem;
+    display: block;
+}
+
+.avatar-box input[type="file"] {
+    width: 100%;
+}
+
+/* ===== Formulario ===== */
+.profile-form {
+    display: grid;
+    gap: 1rem;
+}
+
+.field label {
+    font-weight: 600;
+    display: block;
+    margin-bottom: .35rem;
+}
+
+.field input,
+.field textarea {
+    width: 100%;
+    background: #181818;
+    border: 1px solid #5a5a5a;
+    border-radius: 8px;
+    padding: .65rem .75rem;
+    color: #f5f5f5;
+    font-size: 1rem;
+}
+
+.field textarea {
+    min-height: 80px;
+    resize: vertical;
+}
+
+.field.full {
+    grid-column: 1 / -1;
+}
+
+/* ===== Botones ===== */
+.profile-actions {
+    display: flex;
+    font-family: inherit;
+    gap: .8rem;
+    flex-wrap: wrap;
+}
+
+:where(.field input, .field textarea, .avatar-box input[type="file"]):focus-visible {
+    outline: 3px solid #ff9f9f;
+    outline-offset: 2px;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+    .profile-layout {
+        grid-template-columns: 1fr;
+    }
+}
+
+.field-help {
+    margin: 0.35rem 0 0;
+    color: #d0d0d0;
+    font-size: 0.92rem;
+}
+
+.options-group {
+    border: 1px solid #5a5a5a;
+    border-radius: 10px;
+    padding: 0.8rem;
+}
+
+/* checks de accesibilidad */
+.options-group label {
+    display: flex;
+    gap: .5rem;
+    align-items: center;
+}

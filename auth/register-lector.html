@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../assets/styles/auth.css">
+    <title>Monogatarya - Registro lector</title>
+</head>
+
+<body>
+    <a class="sr-only skip-link" href="#register-reader-title">Saltar al contenido principal</a>
+
+    <main class="container" aria-labelledby="register-reader-title">
+        <button class="btn-back" type="button" onclick="history.back()"
+            aria-label="Volver a la página anterior">❮</button>
+
+        <h1 id="register-reader-title">Registro de lector</h1>
+
+        <form action="../index.html" method="get">
+
+            <!-- NOMBRE -->
+            <label class="sr-only" for="reader-name">Nombre</label>
+            <input id="reader-name" class="btn-input input-name" type="text" name="name" placeholder="Nombre" required
+                minlength="2" maxlength="30" aria-describedby="name-error">
+
+            <div id="name-error" class="error-box error-name" aria-live="polite">
+                <span class="icon" aria-hidden="true">ⓘ</span>
+                <span>Introduce un nombre válido.</span>
+            </div>
+
+            <!-- APELLIDO -->
+            <label class="sr-only" for="reader-lastname">Apellido</label>
+            <input id="reader-lastname" class="btn-input input-lastname" type="text" name="lastname"
+                placeholder="Apellido" required minlength="2" maxlength="30" aria-describedby="lastname-error">
+
+            <div id="lastname-error" class="error-box error-lastname" aria-live="polite">
+                <span class="icon" aria-hidden="true">ⓘ</span>
+                <span>Introduce un apellido válido.</span>
+            </div>
+
+            <!-- EMAIL -->
+            <label class="sr-only" for="reader-email">Correo electrónico</label>
+            <input id="reader-email" class="btn-input input-email" type="email" name="email" placeholder="Email"
+                required autocomplete="email" aria-describedby="email-error">
+
+            <div id="email-error" class="error-box error-email" aria-live="polite">
+                <span class="icon" aria-hidden="true">ⓘ</span>
+                <span>Introduce un correo electrónico válido.</span>
+            </div>
+
+            <!-- CONTRASEÑA -->
+            <label class="sr-only" for="reader-password">Contraseña</label>
+            <input id="reader-password" class="btn-input input-password" type="password" name="password"
+                placeholder="Contraseña" required minlength="8" maxlength="30"
+                pattern="^(?=.*[a-z])(?=.*[A-Z])(?=.*\\d).{8,}$" aria-describedby="password-error"
+                title="Debe tener mínimo 8 caracteres, una mayúscula, una minúscula y un número.">
+
+            <div id="password-error" class="error-box error-password" aria-live="polite">
+                <span class="icon" aria-hidden="true">ⓘ</span>
+                <span>La contraseña debe tener al menos 8 caracteres, una mayúscula, una minúscula y un número.</span>
+            </div>
+
+            <!-- CONFIRMAR CONTRASEÑA -->
+            <label class="sr-only" for="reader-confirm">Confirmar contraseña</label>
+            <input id="reader-confirm" class="btn-input" type="password" name="password_confirm"
+                placeholder="Confirmar contraseña" required minlength="8" maxlength="30"
+                pattern="^(?=.*[a-z])(?=.*[A-Z])(?=.*\\d).{8,}$" aria-describedby="confirm-error">
+
+            <div id="confirm-error" class="error-box error-password" aria-live="polite">
+                <span class="icon" aria-hidden="true">ⓘ</span>
+                <span>La confirmación debe cumplir los mismos requisitos.</span>
+            </div>
+
+            <input class="btn btn-primary" type="submit" value="Registrarse" name="register">
+        </form>
+    </main>
+
+</body>
+
+</html>

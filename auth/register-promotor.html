@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../assets/styles/auth.css">
+    <title>Monogatarya - Registro promotor</title>
+</head>
+
+<body>
+    <a class="sr-only skip-link" href="#register-promoter-title">Saltar al contenido principal</a>
+
+    <main class="container" aria-labelledby="register-promoter-title">
+        <button class="btn-back" type="button" onclick="history.back()"
+            aria-label="Volver a la página anterior">❮</button>
+
+        <h1 id="register-promoter-title">Registro de promotor</h1>
+
+        <form action="../index.html" method="get">
+
+            <!-- NOMBRE -->
+            <label class="sr-only" for="promoter-name">Nombre</label>
+            <input id="promoter-name" name="name" class="btn-input input-name" type="text" placeholder="Nombre" required
+                minlength="2" maxlength="30" aria-describedby="name-error">
+
+            <div id="name-error" class="error-box error-name" aria-live="polite">
+                <span class="icon" aria-hidden="true">ⓘ</span>
+                <span>Introduce un nombre válido.</span>
+            </div>
+
+            <!-- APELLIDO -->
+            <label class="sr-only" for="promoter-lastname">Apellido</label>
+            <input id="promoter-lastname" name="lastname" class="btn-input input-lastname" type="text"
+                placeholder="Apellido" required minlength="2" maxlength="30" aria-describedby="lastname-error">
+
+            <div id="lastname-error" class="error-box error-lastname" aria-live="polite">
+                <span class="icon" aria-hidden="true">ⓘ</span>
+                <span>Introduce un apellido válido.</span>
+            </div>
+
+            <!-- EMAIL -->
+            <label class="sr-only" for="promoter-email">Correo electrónico</label>
+            <input id="promoter-email" name="email" class="btn-input input-email" type="email" placeholder="Email"
+                required autocomplete="email" aria-describedby="email-error">
+
+            <div id="email-error" class="error-box error-email" aria-live="polite">
+                <span class="icon" aria-hidden="true">ⓘ</span>
+                <span>Introduce un correo electrónico válido.</span>
+            </div>
+
+            <!-- ENTIDAD / PROYECTO -->
+            <label class="sr-only" for="promoter-entity">Nombre del proyecto o editorial</label>
+            <input id="promoter-entity" name="entity" class="btn-input" type="text" placeholder="Proyecto / Editorial"
+                required minlength="2" maxlength="50" aria-describedby="entity-error">
+
+            <div id="entity-error" class="error-box error-entity" aria-live="polite">
+                <span class="icon" aria-hidden="true">ⓘ</span>
+                <span>Introduce un nombre de proyecto o editorial válido.</span>
+            </div>
+
+            <!-- CONTRASEÑA -->
+            <label class="sr-only" for="promoter-password">Contraseña</label>
+            <input id="promoter-password" class="btn-input input-password" type="password" name="password"
+                placeholder="Contraseña" required minlength="8" maxlength="30"
+                pattern="^(?=.*[a-z])(?=.*[A-Z])(?=.*\\d).{8,}$" aria-describedby="password-error"
+                title="Debe tener mínimo 8 caracteres, una mayúscula, una minúscula y un número.">
+
+            <div id="password-error" class="error-box error-password" aria-live="polite">
+                <span class="icon" aria-hidden="true">ⓘ</span>
+                <span>La contraseña debe tener al menos 8 caracteres, una mayúscula, una minúscula y un número.</span>
+            </div>
+
+            <input class="btn btn-primary" type="submit" value="Crear cuenta de promotor" name="register-promotor">
+        </form>
+    </main>
+</body>
+
+</html>

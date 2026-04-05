@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="../assets/styles/main.css" />
+    <link rel="stylesheet" href="../assets/styles/user.css" />
+    <title>Monogatarya - Perfil de Usuario</title>
+</head>
+
+<body>
+    <!-- sección principal -->
+    <a class="sr-only skip-link" href="#perfil-main">Saltar al formulario de perfil</a>
+    <!-- header -->
+    <header>
+        <div class="header-gruop">
+            <a href="../index.html" class="logo-link" aria-label="Volver a inicio">
+                <img src="../assets/img/logo.webp" alt="Logo de la página">
+            </a>
+            <h1>MONOGATARYA</h1>
+            <div class="right-group">
+                <a href="../profiles/profile-view.html#perfil-titulo" class="icon-btn white profile-edit-link"
+                    aria-label="Editar perfil">
+                    <span aria-hidden="true">✎</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+
+    <!-- contenido -->
+    <main class="page-main" id="perfil-main">
+        <div class="layout-container" style="min-width: 0;">
+            <section class="card-panel profile-panel" aria-labelledby="perfil-titulo">
+                <h2 id="perfil-titulo" class="section-title">Perfil del usuario</h2>
+                <form class="profile-layout" action="#" method="POST" novalidate>
+
+                    <aside class="avatar-box">
+                        <img src="../assets/img/logo.webp" alt="Avatar actual del usuario">
+
+                        <label for="foto-user" class="file-label">Cambiar foto</label>
+                        <input id="foto-user" type="file" accept="image/*" name="foto_user"
+                            aria-describedby="photo-help">
+                        <p id="photo-help" class="field-help">Formatos: JPG, PNG o WEBP.</p>
+                    </aside>
+
+                    <section class="profile-form">
+
+                        <div class="field">
+                            <label for="nombre">Nombre</label>
+                            <input id="nombre" type="text" placeholder="Introduce tu nombre" name="nombre" required minlength="2"
+                                autocomplete="given-name">
+                        </div>
+
+                        <div class="field">
+                            <label for="apellido">Apellidos</label>
+                            <input id="apellido" type="text" placeholder="Introduce tus apellidos" name="apellido" required
+                                minlength="2" autocomplete="family-name">
+                        </div>
+
+                        <div class="field">
+                            <label for="usuario">Nombre de usuario</label>
+                            <input id="usuario" type="text" placeholder="Nombre de usuario" name="usuario" required minlength="4"
+                                autocomplete="username">
+                        </div>
+
+                        <div class="field">
+                            <label for="password">Contraseña</label>
+                            <input id="password" name="password" type="password" required minlength="8" maxlength="30"
+                                pattern="^(?=.*[a-z])(?=.*[A-Z])(?=.*\d).{8,}$"
+                                title="La contraseña debe tener al menos 8 caracteres, una mayúscula, una minúscula y un número."
+                                aria-describedby="password-help">
+                            <p id="password-help" class="field-help">Mínimo 8 caracteres con mayúscula, minúscula y
+                                número.</p>
+                        </div>
+
+                        <div class="field full">
+                            <label for="bio">Biografía</label>
+                            <textarea id="bio" name="bio" aria-describedby="bio-help" rows="4"></textarea>
+                            <p id="bio-help" class="field-help">Explica gustos manga/anime y necesidades
+                                de accesibilidad.</p>
+                        </div>
+
+                        <fieldset class="field full options-group">
+                            <legend>Preferencias de accesibilidad</legend>
+                            <label for="high-contrast"><input id="high-contrast" name="preferencia_contraste" type="checkbox"> Alto contraste</label>
+                            <label for="reduced-motion"><input id="reduced-motion" name="preferencia_movimiento" type="checkbox"> Reducir
+                                movimiento</label>
+                            <label for="large-text"><input id="large-text" name="preferencia_texto" type="checkbox"> Texto grande</label>
+                        </fieldset>
+
+                        <div class="profile-actions">
+                            <button type="submit" class="btn btn-delete">Guardar cambios</button>
+                            <button type="reset" class="btn btn-delete">Borrar cuenta</button>
+                            <button type="reset" class="btn btn-add">Reiniciar</button>
+                        </div>
+
+                    </section>
+
+                </form>
+            </section>
+        </div>
+    </main>
+
+    <input type="checkbox" id="menu-toggle" aria-label="Abrir o cerrar menú de navegación">
+
+    <nav aria-label="Menú de navegación">
+        <ul class="menu-width">
+            <li><a href="../index.html">Página de inicio</a></li>
+            <li><a href="../events/event-create.html">Crear evento</a></li>
+            <!-- TODO: revisar ruta de este enlace -->
+            <li><a href="../catalogs/manga/manga-catalog.html">Catálogo de mangas</a></li>
+            <li><a href="../events/event-detail.html">Eventos</a></li>
+            <li class="logout"><a href="../auth/login.html">Cerrar sesión</a></li>
+        </ul>
+    </nav>
+
+    <!-- footer simple -->
+    <footer>
+        <div class="container">© 2026 Monogatarya. Todos los derechos reservados.</div>
+    </footer>
+
+</body>
+
+</html>

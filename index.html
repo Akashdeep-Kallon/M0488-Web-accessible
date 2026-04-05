@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="assets/styles/main.css" />
+    <title>Monogatarya - Página principal</title>
+</head>
+
+<body>
+    <!-- sección principal -->
+    <a class="sr-only skip-link" href="#contenido-principal">Saltar al contenido principal</a>
+
+    <!-- header -->
+    <header>
+        <div class="header-gruop">
+            <a href="index.html" class="logo-link" aria-label="Volver a inicio">
+                <img src="assets/img/logo.webp" alt="Logo de la página Monogatarya">
+            </a>
+            <h1>MONOGATARYA</h1>
+            <div class="right-group">
+                <form action="auth/login.html" method="GET">
+                    <button class="btn btn-add" type="submit">Login</button>
+                </form>
+                <form action="auth/register.html" method="GET">
+                    <button class="btn btn-delete" type="submit">Registro</button>
+                </form>
+                <a href="profiles/profile-view.html#perfil-titulo" class="icon-btn white profile-edit-link"
+                    aria-label="Editar perfil">
+                    <span aria-hidden="true">✎</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+
+    <!-- contenido -->
+    <main class="page-main" id="contenido-principal">
+        <div class="layout-container" style="min-width: 0;">
+            <section class="card-panel home-hero" aria-labelledby="hero-title">
+                <div>
+                    <h2 id="hero-title">Bienvenido a Monogatarya</h2>
+                    <p>Descubre novedades de manga y anime, gestiona tu perfil y reserva eventos desde una experiencia
+                        responsive y accesible.</p>
+                    <div class="inline-actions">
+                        <a class="btn-link" href="events/event-detail.html">Ver evento destacado</a>
+                        <a class="btn-link" href="events/event-create.html">Crear evento</a>
+                    </div>
+                </div>
+            </section>
+
+            <section class="card-panel" aria-labelledby="events-title">
+                <h2 id="events-title" class="section-title">8 eventos destacados</h2>
+                <div class="event-grid-4">
+                    <article class="content-card event-card">
+                        <img src="assets/gallery/card-otacun.webp" alt="Cartel Festival del OTACUN 2024">
+                        <h3>Festival del OTACUN 2024</h3>
+                        <p>Encuentro de fans con talleres, cosplay y firma de artistas.</p>
+                        <a class="btn-link" href="events/event-detail.html">Información detallada</a>
+                    </article>
+                    <article class="content-card event-card">
+                        <img src="assets/gallery/card-manga-barcelona.webp"
+                            alt="Cartel Festival del 31 Mangas Barcelona 2025">
+                        <h3>31 Mangas BARCELONA 2025</h3>
+                        <p>Exposición de mangas independientes y firma de autores.</p>
+                        <a class="btn-link" href="events/event-detail-2.html">Información detallada</a>
+                    </article>
+                    <article class="content-card event-card">
+                        <img src="assets/gallery/card-shingekyNoKyojin.webp" alt="Debate Titans Debate Live">
+                        <h3>Titans Debate Live</h3>
+                        <p>Debate crítico sobre narrativa y dirección de anime.</p>
+                        <button class="btn-link btn-muted" type="button" disabled>Próximamente</button>
+                    </article>
+                    <article class="content-card event-card">
+                        <img src="assets/gallery/card-storyboardjpg.jpg" alt="Taller de storyboard de manga">
+                        <h3>Masterclass Storyboard</h3>
+                        <p>Composición visual, ritmo y narrativa para manga.</p>
+                        <button class="btn-link btn-muted" type="button" disabled>Próximamente</button>
+                    </article>
+                    <article class="content-card event-card">
+                        <img src="assets/gallery/card-cine.webp" alt="Cine anime nocturno">
+                        <h3>Cine Nocturno Anime</h3>
+                        <p>Proyecciones con subtítulos descriptivos y acceso adaptado.</p>
+                        <button class="btn-link btn-muted" type="button" disabled>Próximamente</button>
+                    </article>
+                    <article class="content-card event-card">
+                        <img src="assets/gallery/card-retro.png" alt="Zona de videojuegos anime retro">
+                        <h3>Retro Otaku Game Day</h3>
+                        <p>Competición retro con zonas de descanso sensorial.</p>
+                        <button class="btn-link btn-muted" type="button" disabled>Próximamente</button>
+                    </article>
+                    <article class="content-card event-card">
+                        <img src="assets/gallery/card-artist.webp" alt="Artist Alley solidario">
+                        <h3>Artist Alley Solidari</h3>
+                        <p>Fanzines e ilustración indie para causas sociales.</p>
+                        <button class="btn-link btn-muted" type="button" disabled>Próximamente</button>
+                    </article>
+                    <article class="content-card event-card">
+                        <img src="assets/gallery/card-anime-voice.jpg" alt="Conferencia de doblaje anime">
+                        <h3>Anime Voice Summit</h3>
+                        <p>Charlas de doblaje y demostraciones en directo.</p>
+                        <button class="btn-link btn-muted" type="button" disabled>Próximamente</button>
+                    </article>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <input type="checkbox" id="menu-toggle" aria-label="Abrir o cerrar menú de navegación">
+
+    <nav aria-label="Menú de navegación">
+        <ul class="menu-width">
+            <li><a href="index.html">Página de inicio</a></li>
+            <li><a href="events/event-create.html">Crear evento</a></li>
+            <!-- TODO: revisar ruta de este enlace -->
+            <li><a href="catalogs/manga/manga-catalog.html">Catálogo de mangas</a></li>
+            <li><a href="events/event-detail.html">Eventos</a></li>
+            <li><a href="auth/login.html">Login</a></li>
+            <li><a href="auth/register.html">Registro</a></li>
+        </ul>
+    </nav>
+
+    <!-- footer simple -->
+    <footer>
+        <div class="container sitemap">
+            <h2 class="section-title">Mapa web</h2>
+            <nav aria-label="Mapa del lloc web">
+                <ul class="sitemap-list">
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="events/event-detail.html">Detalle evento 1</a></li>
+                    <li><a href="events/event-detail-2.html">Detalle evento 2</a></li>
+                    <li><a href="auth/login.html">Login</a></li>
+                    <li><a href="auth/register.html">Registro</a></li>
+                    <li><a href="profiles/profile-view.html">Modificar perfil</a></li>
+                    <li><a href="events/event-create.html">Crear evento</a></li>
+                </ul>
+            </nav>
+            <p>© 2026 Monogatarya. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+</body>
+
+</html>

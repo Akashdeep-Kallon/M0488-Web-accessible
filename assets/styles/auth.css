@@ -1,0 +1,268 @@
+/* formulario auth */
+* {
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+:root {
+    --accent: #b00020;
+    --focus: #ffb3bf;
+}
+
+html,
+body {
+    overflow-x: hidden;
+    overflow-y: auto;
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    min-height: 100%;
+}
+
+/* BODY */
+body {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.78), rgba(0, 0, 0, 0.78)), url("../img/background-image.webp");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+/* CONTAINER */
+.container {
+    width: 100%;
+    max-width: 440px;
+    min-height: 100dvh;
+    padding: 40px 30px;
+    background: rgba(0, 0, 0, 0.65);
+    backdrop-filter: blur(2px);
+    text-align: center;
+}
+
+.container h1,
+.container h2 {
+    font-size: clamp(28px, 4vw, 42px);
+    margin-bottom: 30px;
+}
+
+/* BOTONES */
+.btn {
+    width: 100%;
+    max-width: 373px;
+    min-height: 73px;
+    font-size: 22px;
+    font-weight: 600;
+    border: none;
+    -webkit-border-radius: 10px;
+    border-radius: 10px;
+    cursor: pointer;
+    user-select: none;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+    transition: transform 0.12s ease, background-color .2s ease;
+}
+
+.btn:hover {
+    transform: translateY(-1px);
+}
+
+.btn:active {
+    transform: scale(0.96);
+}
+
+.btn-primary {
+    background: rgba(255, 255, 255, 0.9);
+    color: black;
+    margin-bottom: 20px;
+}
+
+.btn-secondary {
+    background: rgba(255, 255, 255, 0.2);
+    color: white;
+}
+
+/* INPUTS */
+.btn-input {
+    width: 100%;
+    max-width: 373px;
+    min-height: 73px;
+    margin-bottom: 12px;
+    padding: 0 20px;
+    font-size: 20px;
+    font-weight: 500;
+    color: #fff;
+    background: rgba(255, 255, 255, 0.18);
+    border: 1px solid transparent;
+    border-radius: 10px;
+    outline: none;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+}
+
+.btn-input::placeholder {
+    color: rgba(255, 255, 255, 0.7);
+}
+
+/* BACK BUTTON */
+.btn-back {
+    font-size: 20px;
+    color: rgba(255, 255, 255, 0.88);
+    background: none;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+}
+
+.btn-back:hover {
+    color: var(--accent);
+}
+
+.btn-back:active {
+    transform: scale(0.96);
+}
+
+/* ESTADOS DE ERROR */
+.error-box {
+    width: 100%;
+    max-width: 373px;
+    margin: 8px auto 18px;
+    padding: 10px 14px;
+    background: #ffbaba;
+    color: #9c0000;
+    font-size: 14px;
+    border-radius: 6px;
+    display: none;
+    gap: 8px;
+    align-items: center;
+}
+
+.btn-input:required:invalid:not(:placeholder-shown) {
+    border: 2px solid #ff4d4d;
+    background: rgba(255, 77, 77, 0.2);
+}
+
+/* Email inválido */
+form:has(.input-email:invalid:not(:placeholder-shown)) .error-email {
+    display: flex;
+}
+
+/* Contraseña inválida */
+form:has(.input-password:invalid:not(:placeholder-shown)) .error-password {
+    display: flex;
+}
+
+
+/* REMEMBER */
+.remember {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 20px;
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.8);
+}
+
+/* TABLET */
+@media (max-width: 768px) {
+    .container {
+        padding: 30px 24px;
+    }
+
+    .btn,
+    .btn-input {
+        min-height: 60px;
+        font-size: 18px;
+    }
+}
+
+/* MOBILE */
+@media (max-width: 480px) {
+    body {
+        align-items: flex-start;
+    }
+
+    .container {
+        min-height: 100dvh;
+        padding: 24px 18px;
+    }
+
+    .btn,
+    .btn-input {
+        min-height: 54px;
+        font-size: 16px;
+    }
+
+    .container h1,
+    .container h2 {
+        margin-bottom: 20px;
+    }
+}
+
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+.container p {
+    margin: 0 0 24px;
+    color: rgba(255, 255, 255, 0.85);
+}
+
+.container nav {
+    display: grid;
+    gap: 12px;
+}
+
+.container .btn {
+    text-decoration: none;
+}
+
+/* texto intermedio */
+.divider {
+    margin: 8px 0 16px;
+    color: inherit;
+}
+
+:where(button, input):focus-visible {
+    outline: 3px solid var(--focus);
+    outline-offset: 2px;
+}
+
+label {
+    display: block;
+    text-align: left;
+    margin: 0.25rem auto 0.4rem;
+    max-width: 373px;
+    font-weight: 600;
+}
+
+.help-text {
+    max-width: 373px;
+    margin: -4px auto 10px;
+    text-align: left;
+    color: #f0f0f0;
+    font-size: 0.9rem;
+}
+
+.skip-link:focus {
+    position: static;
+    width: auto;
+    height: auto;
+    clip: auto;
+    white-space: normal;
+    padding: 0.5rem 1rem;
+    background: #ffffff;
+    color: #000000;
+    font-weight: bold;
+    z-index: 9999;
+}
